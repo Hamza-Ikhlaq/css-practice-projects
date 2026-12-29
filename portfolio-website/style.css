@@ -20,7 +20,7 @@
 body {
   color: var(--surface);
   background-color: var(--navy);
-  font-family: "Courier New", Courier, monospace;
+  font-family: "Roboto", sans-serif;
 }
 .container {
   max-width: 1200px;
