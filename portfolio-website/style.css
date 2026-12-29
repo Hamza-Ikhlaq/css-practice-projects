@@ -186,3 +186,70 @@ body {
   padding-block: 20px;
   font-size: 16px;
 }
+
+@media (max-width: 768px) {
+  .header-bar {
+    flex-direction: column;
+    column-gap: 20px;
+
+    .brand-logo {
+      flex-direction: column;
+    }
+  }
+  .hero-section {
+    padding-block: 66px;
+
+    .hero-heading {
+      font-size: 24px;
+    }
+  }
+  .info-section {
+    .info-section-grid {
+      grid-template-columns: auto;
+
+      .projects-col {
+        padding-block: 20px 40px;
+        border: none;
+
+        .project-title {
+          font-size: 18px;
+          margin-bottom: 20px;
+        }
+      }
+      .experience-col {
+        padding-block: 20px 40px;
+        border: none;
+        padding-inline: 0;
+
+        .experience-title {
+          font-size: 18px;
+          margin-bottom: 20px;
+        }
+        .roadmap-experience {
+          border-bottom: none;
+        }
+      }
+      .education-col {
+        padding-block: 20px 40px;
+        padding-left: 0;
+        border: none;
+
+        .education-heading {
+          font-size: 18px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+  .reviews-section {
+    padding-block: 40px;
+
+    .title {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+    .reviews-cards {
+      flex-direction: column;
+    }
+  }
+}
