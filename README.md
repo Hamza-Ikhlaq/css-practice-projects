@@ -4,9 +4,10 @@ A collection of small projects I build to practice CSS styling and responsive la
 
 ## Projects
 
-| #   | Project           | Location                                   | Brief                                                       |
-| --- | ----------------- | ------------------------------------------ | ----------------------------------------------------------- |
-| 1   | Portfolio Website | [`portfolio-website`](./portfolio-website) | [roadmap.sh](https://roadmap.sh/projects/portfolio-website) |
+| #   | Project            | Location                                   | Brief                                                       |
+| --- | ------------------ | ------------------------------------------ | ----------------------------------------------------------- |
+| 1   | Portfolio Website  | [`portfolio-website`](./portfolio-website) | [roadmap.sh](https://roadmap.sh/projects/portfolio-website) |
+| 2   | Testimonials Cards | [`testimonial-cards`](./testimonial-cards) | [roadmap.sh](https://roadmap.sh/projects/testimonial-cards) |
 
 ## 1. Portfolio Website
 
@@ -22,6 +23,19 @@ A responsive portfolio website built by adding CSS styles to an existing HTML st
 - Footer with copyright information
 - CSS custom properties for the navy, teal, amber and neutral color palette
 - Mobile layout using responsive media queries
+
+## 2. Testimonials Cards
+
+A responsive collection of testimonial card layouts that showcase profile information, quotations and rating assets using CSS.
+
+### Features
+
+- Dark speech bubble testimonial card with a pointer
+- Border-style testimonial card
+- Profile avatar and developer role details
+- Full-width featured testimonial with portrait and rating image
+- Flexbox layouts for testimonial content and profile information
+- Rounded card designs and balanced spacing
 
 ### Run locally
 
