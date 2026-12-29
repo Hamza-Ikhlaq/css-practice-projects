@@ -1,4 +1,14 @@
 :root {
+  --navy: #14213d;
+  --teal: #0f766e;
+  --amber: #f4a51c;
+  --bg: #f5f8fa;
+  --surface: #fff;
+  --tint: #e6f4f1;
+  --text: #1f2937;
+  --muted: #5b6676;
+  --border: #d5dee8;
+  --text-on-navy: #c3cde0;
 }
 *,
 ::before,
@@ -8,7 +18,94 @@
   padding: 0;
 }
 body {
-  color: #000;
-  background-color: #fff;
+  color: var(--surface);
+  background-color: var(--navy);
   font-family: "Courier New", Courier, monospace;
+}
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 24px;
+
+  .brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .logo-box {
+      width: 30px;
+      height: 30px;
+      background-color: var(--amber);
+      border-radius: 8px;
+    }
+    .brand-text {
+      text-decoration: none;
+      color: var(--surface);
+      font-size: 20px;
+    }
+  }
+  .navbar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    .navbar-links {
+      color: var(--surface);
+      font-size: 20px;
+      text-decoration: none;
+    }
+    span {
+      color: var(--amber);
+    }
+  }
+}
+.hero-section {
+  padding-block: 124px;
+  text-align: center;
+
+  .hero-heading {
+    font-size: 52px;
+  }
+  .hero-para {
+    font-size: 18px;
+  }
+}
+.info-section {
+  background-color: var(--surface);
+  color: var(--text);
+  border-bottom: 1px solid var(--muted);
+  display: grid;
+  grid-template-columns: 3fr 3fr 3fr;
+
+  .projects-col {
+    padding-block: 20px 80px;
+
+    .project-title {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    .project-list {
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+
+      .project-list-item {
+        font-size: 18px;
+        font-weight: bold;
+        padding-block: 12px;
+        border-bottom: 1px solid var(--muted);
+      }
+    }
+  }
+}
+.footer-text {
+  text-align: center;
+  padding-block: 20px;
+  font-size: 16px;
 }
