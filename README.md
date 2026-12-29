@@ -8,6 +8,7 @@ A collection of small projects I build to practice CSS styling and responsive la
 | --- | ------------------ | ------------------------------------------ | ----------------------------------------------------------- |
 | 1   | Portfolio Website  | [`portfolio-website`](./portfolio-website) | [roadmap.sh](https://roadmap.sh/projects/portfolio-website) |
 | 2   | Testimonials Cards | [`testimonial-cards`](./testimonial-cards) | [roadmap.sh](https://roadmap.sh/projects/testimonial-cards) |
+| 3   | Pricing Cards      | [`pricing-cards`](./pricing-cards)         | [roadmap.sh](https://roadmap.sh/projects/pricing-cards)     |
 
 ## 1. Portfolio Website
 
@@ -43,6 +44,19 @@ A responsive collection of testimonial card layouts that showcase profile inform
 git clone git@github.com:Hamza-Ikhlaq/css-practice-projects.git
 cd css-practice-projects
 ```
+
+## 3. Pricing Cards
+
+A set of three pricing plan cards for Basic, Pro and Business tiers, styled with CSS and arranged side by side on larger screens.
+
+### Features
+
+- Three pricing tiers with monthly prices, descriptions and feature lists
+- Highlighted Pro plan with a “Most Popular” badge
+- Checkmark icons for included features
+- Interactive plan buttons with hover states
+- Flexbox layout that stacks the cards on smaller screens
+- Montserrat typography and rounded card styling
 
 ## Author
 
