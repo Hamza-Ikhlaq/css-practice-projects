@@ -4,9 +4,9 @@ A collection of small projects I build to practice CSS styling and responsive la
 
 ## Projects
 
-| #   | Project           | Location                                   | Brief                                                        |
-| --- | ----------------- | ------------------------------------------ | ------------------------------------------------------------ |
-| 1   | Portfolio Website | [`portfolio-website`](./portfolio-website) | [roadmap.sh](https://roadmap.sh/packs/css/portfolio-website) |
+| #   | Project           | Location                                   | Brief                                                       |
+| --- | ----------------- | ------------------------------------------ | ----------------------------------------------------------- |
+| 1   | Portfolio Website | [`portfolio-website`](./portfolio-website) | [roadmap.sh](https://roadmap.sh/projects/portfolio-website) |
 
 ## 1. Portfolio Website
 
