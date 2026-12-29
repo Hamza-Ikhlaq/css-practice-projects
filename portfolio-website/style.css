@@ -79,12 +79,16 @@ body {
 .info-section {
   background-color: var(--surface);
   color: var(--text);
-  border-bottom: 1px solid var(--muted);
-  display: grid;
-  grid-template-columns: 3fr 3fr 3fr;
+  border-bottom: 1px solid var(--border);
+
+  .info-section-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
 
   .projects-col {
     padding-block: 20px 80px;
+    border-left: 1px solid var(--border);
 
     .project-title {
       font-size: 36px;
@@ -99,7 +103,80 @@ body {
         font-size: 18px;
         font-weight: bold;
         padding-block: 12px;
-        border-bottom: 1px solid var(--muted);
+        border-bottom: 1px solid var(--border);
+      }
+    }
+  }
+  .experience-col {
+    padding-block: 20px 80px;
+    padding-inline: 20px;
+    border-right: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+
+    .experience-title {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    .roadmap-experience {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    .open-source-experience {
+      padding-top: 20px;
+    }
+    .experience-heading {
+      color: var(--teal);
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .profile-link {
+      color: var(--teal);
+    }
+  }
+  .education-col {
+    padding-block: 20px 80px;
+    padding-left: 20px;
+    border-right: 1px solid var(--border);
+
+    .education-heading {
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+    .education-para {
+      font-size: 18px;
+    }
+    .courses-list {
+      list-style-type: none;
+      margin-block: 20px;
+      padding: 0;
+    }
+  }
+}
+.reviews-section {
+  background-color: var(--bg);
+  padding-block: 80px;
+
+  .title {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: var(--text);
+  }
+  .reviews-cards {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .reviews-card {
+      background-color: var(--surface);
+      color: var(--text);
+      padding: 20px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--amber);
+
+      .reviews-desc {
+        font-size: 18px;
+        margin-bottom: 10px;
       }
     }
   }
